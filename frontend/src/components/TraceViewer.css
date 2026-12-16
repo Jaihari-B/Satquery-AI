@@ -1,0 +1,66 @@
+.trace-viewer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.trace-viewer h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.trace-viewer code {
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.trace-viewer__steps {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.trace-viewer__step button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  text-align: left;
+  cursor: pointer;
+}
+
+.trace-viewer__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+
+.trace-viewer__step--error .trace-viewer__dot {
+  background: var(--danger);
+}
+
+.trace-viewer__time {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.trace-viewer pre {
+  margin: 6px 0 0;
+  padding: 12px;
+  overflow-x: auto;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  font-size: 0.78rem;
+}

@@ -1,0 +1,115 @@
+.result-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.result-card--empty p {
+  color: var(--muted);
+}
+
+.result-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.result-card__chip {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.result-card__answer {
+  margin: 14px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.result-card__confidence {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.result-card__bar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--surface-alt);
+}
+
+.result-card__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--ok));
+}
+
+.result-card__issues {
+  margin: 14px 0 0;
+  padding: 10px 14px 10px 28px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.result-card__issues--warning {
+  background: rgba(240, 178, 74, 0.15);
+  color: var(--warn);
+}
+
+.result-card__issues--error {
+  background: rgba(209, 52, 74, 0.12);
+  color: var(--danger);
+}
+
+.result-card__issues strong {
+  margin-right: 6px;
+}
+
+.result-card__overlay {
+  margin: 16px 0 0;
+}
+
+.result-card__overlay img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.result-card__overlay figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.result-card__evidence {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.result-card__evidence th,
+.result-card__evidence td {
+  padding: 8px 4px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.result-card__evidence th {
+  color: var(--muted);
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.result-card__evidence td {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

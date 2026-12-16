@@ -1,0 +1,56 @@
+.question-box h2 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.question-box textarea {
+  width: 100%;
+  padding: 12px 14px;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-alt);
+}
+
+.question-box textarea:focus {
+  outline: 2px solid var(--primary);
+  border-color: transparent;
+}
+
+.question-box__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.question-box__chips button {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.question-box__chips button:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.question-box__submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), #5aa0ff);
+  color: var(--primary-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.question-box__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

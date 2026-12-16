@@ -1,0 +1,21 @@
+# Python virtual environments & bytecode
+myenv/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / frontend builds
+node_modules/
+dist/
+
+# Runtime generated artifacts
+backend/uploads/*
+backend/traces/*
+backend/overlays/*
+
+# OS files
+.DS_Store
+Thumbs.db
